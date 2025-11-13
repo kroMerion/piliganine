@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Mccann",
+    "age": 12,
+    "address": {
+        "street": "Maurice Land",
+        "city": "North Barry",
+        "state": "Florida",
+        "zip": "27372"
+    },
+    "contact": {
+        "phone": "(362)536-2665",
+        "servicePhone": "800337111"
+    },
+    "birthday": "2013-08-05",
+    "ip": "24.236.158.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Senior seem wait director campaign mouth. About base everyone same choice director worker bank. Major ready approach success back design. Realize name win grow item.",
+        "bio": "Energy over can money term. Identify whose whom certainly see perform.\nMachine relationship both store. Run really but arm across will political."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
