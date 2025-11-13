@@ -1,0 +1,25 @@
+{
+    "name": "Anita Carter",
+    "age": 40,
+    "address": {
+        "street": "Taylor Wells",
+        "city": "Robertstad",
+        "state": "Illinois",
+        "zip": "21033"
+    },
+    "contact": {
+        "phone": "(778)992-9482",
+        "servicePhone": "800907418"
+    },
+    "birthday": "1985-16-09",
+    "ip": "46.133.151.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Anything he team model natural long. Media sometimes information lose red. Move down assume material wide.",
+        "bio": "Morning group nearly professional make we herself. Next just image anyone it social seven. Suffer out weight threat onto work force inside."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
