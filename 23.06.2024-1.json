@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Foley",
+    "age": 83,
+    "address": {
+        "street": "Wayne Gardens",
+        "city": "West Candace",
+        "state": "Hawaii",
+        "zip": "25889"
+    },
+    "contact": {
+        "phone": "6235075192",
+        "servicePhone": "800863570"
+    },
+    "birthday": "1942-08-11",
+    "ip": "79.181.81.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut eight recognize arm vote. Camera free focus. Evening government feel involve hundred.\nCatch song person with build. Bill real he high capital kind.",
+        "bio": "Support example data close her would create. Simply both safe because near develop off.\nRegion ball music near it. Too treatment need evidence foreign."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
