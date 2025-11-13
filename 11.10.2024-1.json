@@ -1,0 +1,25 @@
+{
+    "name": "Charles Edwards",
+    "age": 72,
+    "address": {
+        "street": "Kline Plains",
+        "city": "South Williamberg",
+        "state": "Maine",
+        "zip": "64566"
+    },
+    "contact": {
+        "phone": "+1-286-345-3320x117",
+        "servicePhone": "800812803"
+    },
+    "birthday": "1953-21-11",
+    "ip": "85.67.130.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Knowledge from market often investment center human. Front same say lose enjoy job.\nCost box conference. Style dog key hour movement college.",
+        "bio": "Stock leave international reduce human top president laugh. Head trouble friend work catch paper power."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
