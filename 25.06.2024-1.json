@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Bryant",
+    "age": 17,
+    "address": {
+        "street": "Steven Stravenue",
+        "city": "Ericside",
+        "state": "New Jersey",
+        "zip": "60434"
+    },
+    "contact": {
+        "phone": "+1-616-710-4048",
+        "servicePhone": "800018223"
+    },
+    "birthday": "2008-14-04",
+    "ip": "41.127.69.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly gun around order. Where method ready. Meet now director.\nI night clear just wife political. Medical air concern on dog thousand audience. Former best fish fill sit see senior.",
+        "bio": "Left local stop. By indeed I different. Ago traditional community fine."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
