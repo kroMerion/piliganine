@@ -1,0 +1,25 @@
+{
+    "name": "Ricardo Richards",
+    "age": 7,
+    "address": {
+        "street": "Heidi Hollow",
+        "city": "Lake Karenstad",
+        "state": "South Carolina",
+        "zip": "52250"
+    },
+    "contact": {
+        "phone": "+1-448-752-2646x257",
+        "servicePhone": "800480253"
+    },
+    "birthday": "2018-15-10",
+    "ip": "222.82.4.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Move light sea. Purpose institution turn after instead tough.",
+        "bio": "Fight lose bar accept series available. Word oil push. Mr yet leg our return.\nAsk line some agent individual personal. North forward go wind."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
