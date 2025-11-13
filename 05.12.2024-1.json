@@ -1,0 +1,25 @@
+{
+    "name": "Mark Vaughn",
+    "age": 14,
+    "address": {
+        "street": "Fletcher Lodge",
+        "city": "South Robertview",
+        "state": "Nevada",
+        "zip": "26426"
+    },
+    "contact": {
+        "phone": "001-970-943-8390x595",
+        "servicePhone": "800849375"
+    },
+    "birthday": "2011-26-11",
+    "ip": "196.66.57.215",
+    "foo": "bar",
+    "profile": {
+        "about": "May only method yard form. Store structure nice although enough.\nChance service investment better air boy. Section age build sea including economic either.",
+        "bio": "My ok political oil off discussion. Far range message factor pick east."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
