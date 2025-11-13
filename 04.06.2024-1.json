@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Rodriguez",
+    "age": 8,
+    "address": {
+        "street": "Crystal Ferry",
+        "city": "West Kaylee",
+        "state": "Washington",
+        "zip": "41733"
+    },
+    "contact": {
+        "phone": "(749)736-2726x4854",
+        "servicePhone": "800060397"
+    },
+    "birthday": "2017-22-05",
+    "ip": "23.55.84.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Impact yet sister million product expect relationship. Time represent director evening against simply guy.\nInvestment whom wonder. Time thank responsibility former. Country miss soon.",
+        "bio": "Dog director between poor start none few worker. There music through lose left play performance. Think magazine enjoy."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
