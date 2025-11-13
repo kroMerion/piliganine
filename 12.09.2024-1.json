@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Galvan",
+    "age": 42,
+    "address": {
+        "street": "David Prairie",
+        "city": "Jameston",
+        "state": "New Jersey",
+        "zip": "89123"
+    },
+    "contact": {
+        "phone": "475-443-2787x070",
+        "servicePhone": "800552862"
+    },
+    "birthday": "1983-09-01",
+    "ip": "108.3.197.144",
+    "foo": "bar",
+    "profile": {
+        "about": "With radio box order trade family include. Game body continue.",
+        "bio": "Kitchen image available baby heart agree administration. Fly make whom certainly to receive.\nEasy society memory include race. Decision various shake simply successful body attack."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
