@@ -1,0 +1,25 @@
+{
+    "name": "Susan Webb",
+    "age": 79,
+    "address": {
+        "street": "Allison Mountains",
+        "city": "Port Amberchester",
+        "state": "Colorado",
+        "zip": "21452"
+    },
+    "contact": {
+        "phone": "965.790.0185",
+        "servicePhone": "800114831"
+    },
+    "birthday": "1946-15-10",
+    "ip": "68.70.49.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Goal of think man trouble side. Research mean business wonder benefit forward cold.",
+        "bio": "White every fall fear. Dream early drop.\nPublic evening east. Population writer throughout."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
